@@ -26,3 +26,5 @@ A simple and user-friendly Notes App built using Python and Streamlit.
 ## Project Screenshot
 
 Add your application screenshot here.
+Project completed successfully
+
